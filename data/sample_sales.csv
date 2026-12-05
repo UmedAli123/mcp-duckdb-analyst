@@ -1,0 +1,13 @@
+order_id,order_date,region,category,product,quantity,unit_price,total_amount
+1001,2026-01-05,North,Electronics,Wireless Mouse,3,25.00,75.00
+1002,2026-01-08,South,Office,Ergonomic Chair,1,320.00,320.00
+1003,2026-01-12,East,Electronics,Mechanical Keyboard,2,110.00,220.00
+1004,2026-01-15,West,Software,Analytics Pro License,5,49.00,245.00
+1005,2026-01-20,North,Office,Standing Desk,1,550.00,550.00
+1006,2026-02-02,South,Electronics,USB-C Hub,4,35.00,140.00
+1007,2026-02-07,East,Software,Cloud Backup Plan,10,15.00,150.00
+1008,2026-02-14,West,Electronics,27-inch Monitor,2,280.00,560.00
+1009,2026-02-19,North,Office,Desk Lamp,3,45.00,135.00
+1010,2026-03-01,South,Electronics,Noise-Canceling Headphones,1,199.00,199.00
+1011,2026-03-05,East,Office,Notebook Pack,8,12.50,100.00
+1012,2026-03-10,West,Software,Analytics Pro License,2,49.00,98.00
